@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<title>hello.</title>
+    <head>
+        <h1>hello.</h1><br>
+        <p>This is my test project for Website Developing.</p>
+        <p>Nothing important will be done for this website.</p>
+        <p>I will be simulating a page that registers an account.</p>
+    </head>
+    <body>
+        <form onsubmit="redirectUser(event)">
+        <label>First, enter your name.</label><br>
+        <input type="text" placeholder="e.g., Devin Schuller" required><br>
+
+        <label>Secondly, enter your E-mail.</label><br>
+        <input type="email" placeholder="e.g., devinschull11@hotmail.com" required><br>
+
+        <label>You're almost there. Now create a password.</label><br>
+        <input type="password" id="password1" required><br>
+
+        <label>Confirm it.</label><br>
+        <input type="password" id="password2" required><br>
+
+        <label>Confirm it again.</label><br>
+        <input type="password" id="password3" required><br>
+
+        <label>Good job. Now enter your birthday.</label><br>
+        <input type="date" required><br>
+
+        <input type="submit">
+        </form>
+    </body>
+<script>
+
+function redirectUser(event) {
+
+    event.preventDefault();
+
+    let pass1 = document.getElementById("password1").value;
+    let pass2 = document.getElementById("password2").value;
+    let pass3 = document.getElementById("password3").value;
+
+    if (pass1 === pass2 && pass2 === pass3) {
+
+        window.location.href = "https://www.youtube.com/@miyankun";
+
+    } 
+
+    else {
+
+        document.getElementById("message").innerHTML =
+        "Passwords do not match!";
+
+    }
+
+}
+
+</script>
+</html>
